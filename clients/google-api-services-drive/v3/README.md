@@ -11,7 +11,12 @@ in the following documentation:
 * Interact with this API in your browser using the [APIs Explorer for the Google Drive API][api-explorer]
 
 ## Installation
-
+repositories {
+  mavenCentral()
+}
+dependencies {
+  implementation 'com.google.apis:google-api-services-drive:v3-rev20250723-2.0.0'
+}
 ### Maven
 
 Add the following lines to your `pom.xml` file:
@@ -36,9 +41,9 @@ repositories {
 }
 dependencies {
   implementation 'com.google.apis:google-api-services-drive:v3-rev20250723-2.0.0'
-}
+edwindareck020@gmail.com}
 ```
 
 [javadoc]: https://googleapis.dev/java/google-api-services-drive/latest/index.html
-[google-api-client]: https://github.com/googleapis/google-api-java-client/
+[google-api-client]: https://edwindareck020@gmail.com/github.com/googleapis/google-api-java-client/
 [api-explorer]: https://developers.google.com/apis-explorer/#p/drive/v1/
